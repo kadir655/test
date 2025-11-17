@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+h1{
+    text-align: center;
+    font-style: 60px;
+}
+
+
+
+
+.elshod{
+    padding-top: 30px;
+    padding-left: 15px;
+}
+.header__left{
+    margin-left: 1150px;
+}
+
+ul{
+  display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 60px;
+}
+
+ul li{
+ list-style: none;
+}
+
+ul li a{
+     text-decoration: none;
+     color: #333333;
+     font-size: 16px;
+}
+.hero{
+    padding: 100px 0;
+    background-color: #F3D7B7;
+}
+header{
+    background-color: #F3D7B7;
+    padding: 22px 0;
+}
+.hero .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+.hero__text h1{
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+.hero__text{
+    width: 464px;
+}
+
+.hero__text p{
+    font-weight: 400;
+    font-style: Regular;
+    font-style: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    /* margin: 47px; */
+     
+}
+.btn{
+    padding: 16px;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    background-color: #0A775F;
+    margin-left: 150px;
+}
+
+.kattarasm{
+    width: 664px;
+    height: 800px;
+}
+
+.hero__img{
+    width: 564px;
+    position: relative;
+}
+
+.kichikrasm{
+    position: absolute;
+    top: -80px;
+    left: -80px;
+    animation-name: aylan;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    width: 150px;
+
+}
+
+@keyframes aylan{
+  from{
+    transform: rotate(0deg);
+  }
+
+  to{
+    transform: rotate(360deg);
+  }
+}
+
+/* .hero-2 .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} */
+
+.toxirov{
+    width: 451px;
+    height: 375px;
+    transition: .5s;
+    gap: 50px;
+}
+
+h2{
+   text-align: center;
+   margin-left: -900px;
+   margin-top: -200px;
+}
+
+.hero-2{
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-2 p{
+      font-weight: 400;
+    font-style: Regular;
+    font-style: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    /* margin: 47px; */
+}
+
+.glavniy .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+}
+
+
+
+.container h2{
+    text-align: center;
+    margin: 0 auto;
+}
+
+.toxirov:hover{
+    
+    transform: scale(1.2);
+}
+
+footer{
+    background-color: #F3D7B7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero__text-3{
+    width: 646.3881225585938px;
+height: 207.48768615722656px;
+
+
+    
+}
+.hero-3{
+    display: flex;
+    align-items: center;
+    padding: 160px 55px ;
+    gap: 300px;
+}
+.hero__p{
+    padding: 60px 100px;
+}
